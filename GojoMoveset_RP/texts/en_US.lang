@@ -1,0 +1,15 @@
+# Gojo Moveset ability items and messages (en_US)
+item.minecraft:blue_dye=Lapse: Blue Catalyst
+item.minecraft:cyan_dye=Lapse: Blue Catalyst
+item.minecraft:red_dye=Reversal: Red Catalyst
+item.minecraft:purple_dye=Hollow Purple Catalyst
+item.minecraft:glistering_melon_slice=Reverse Cursed Technique
+item.minecraft:echo_shard=Unlimited Void
+gojo.ability.infinity=Infinity
+gojo.ability.lapse=Lapse: Blue
+gojo.ability.reversal=Reversal: Red
+gojo.ability.purple=Hollow Purple
+gojo.ability.rct=Reverse Cursed Technique
+gojo.ability.void=Unlimited Void
+gojo.cooldown=§b%s§r on cooldown: §e%ss
+gojo.activated=§b%s§r activated!
